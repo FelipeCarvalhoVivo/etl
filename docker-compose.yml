@@ -1,0 +1,10 @@
+services:
+  mysql-db:
+    image: mysql:8.0
+    container_name: mysql_etl_source
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: banco_etl_origem
+    ports:
+      - "3307:3306"
